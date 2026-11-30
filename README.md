@@ -25,13 +25,13 @@ https://raw.githubusercontent.com/rui1z3/quantumult-x-config/main/QuantumultX.co
 | Google AI | 手动选台湾、美国、日本、狮城或香港，默认台湾。地区内每 10 分钟测速优选，闲置时不测 |
 | Claude | 手动选台湾、美国、日本或狮城，默认台湾，地区内自动优选 |
 
-普通 Google 搜索走全球加速，YouTube 走国际媒体。需要临时指定具体节点时，可以在支持 PROXY 选项的策略里选择它，再在内置 PROXY 里选节点。
+普通 Google 搜索走全球加速，YouTube 走国际媒体。AI、Google AI 和 Claude 也可以手动选择「全球加速」，跟随它当前选定的出口。要指定单个节点，可以在这三组里选 `PROXY`，再到内置 `PROXY` 选节点。Claude 的地区选项不含香港。若选择「全球加速」或 `PROXY`，出口由对应策略决定。
 
 ## AI 规则
 
 Google AI、Claude、AI 直接订阅 [MetaCubeX 的规则](https://github.com/MetaCubeX/meta-rules-dat)，Quantumult X 每 24 小时刷新。Google AI 包含 Gemini、AI Studio、NotebookLM 和 Antigravity。AI 保留 ChatGPT、Grok、Perplexity 等的分流，Google AI 和 Claude 使用各自的规则。
 
-Google AI 使用所选地区的自动测速组。各项 Google 服务能否使用仍取决于节点的出口和服务支持情况。
+Google AI 选择地区时使用对应的自动测速组。各项 Google 服务能否使用仍取决于节点的出口和服务支持情况。
 
 ## 更新
 
