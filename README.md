@@ -37,4 +37,4 @@ Google AI 选择地区时使用对应的自动测速组。各项 Google 服务�
 
 AI 和 TikTok 的域名列表按 24 小时刷新。策略组、订阅地址、测速参数或图标变动时，用同一条 Raw 链接重新下载主配置。
 
-AI 使用自制黑色字标。其他策略图标来自 [fmz200](https://github.com/fmz200/wool_scripts)、[lige47](https://github.com/lige47/lige_icon) 和 [Qure](https://github.com/Koolson/Qure)。
+AI 使用自制黑色字标。其他策略图标来自 [fmz200](https://github.com/fmz200/wool_scripts)、[lige47](https://github.com/lige47/lige_icon) 和 [Qure](https://github.com/Koolson/Qure)。「国际媒体」和「全球加速」分别使用 Google Material Symbols 和 Microsoft Fluent UI System Icons，见 [第三方图标许可](THIRD_PARTY_ICON_NOTICES.txt)。
