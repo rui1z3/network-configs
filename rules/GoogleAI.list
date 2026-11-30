@@ -1,0 +1,12 @@
+# Google AI
+host-suffix, gemini.google.com, Google AI
+host-suffix, aistudio.google.com, Google AI
+host-suffix, ai.google.dev, Google AI
+host-suffix, makersuite.google.com, Google AI
+host-suffix, generativelanguage.googleapis.com, Google AI
+host-suffix, notebooklm.google.com, Google AI
+host-suffix, notebooklm.google, Google AI
+host-suffix, proactivebackend-pa.googleapis.com, Google AI
+host-suffix, deepmind.google, Google AI
+host-suffix, deepmind.com, Google AI
+host-suffix, generativeai.google, Google AI
