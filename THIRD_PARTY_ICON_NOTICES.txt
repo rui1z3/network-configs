@@ -4,7 +4,7 @@ Third-party icon notices
 
 ----------------------------------------------------------------------
 
-international-media-p4.png
+international-media-p4.png, international-media-p4-108.png
 Google Material Symbols — Animated Images (Rounded)
 Copyright Google LLC
 https://github.com/google/material-design-icons
@@ -214,7 +214,7 @@ Apache License
 
 ----------------------------------------------------------------------
 
-global-acceleration-g2.png
+global-acceleration-g2.png, global-acceleration-g2-108.png
 Microsoft Fluent UI System Color Icons — Globe 24 Color
 https://github.com/microsoft/fluentui-system-icons
 Rasterized to PNG for Quantumult X.
