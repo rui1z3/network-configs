@@ -14,7 +14,7 @@
 | 全局「自动选择」 | 自动测速优选，检测间隔 20 分钟，闲置时不测 |
 | Google Drive | 从所有节点手动选一个。分流覆盖 Drive 专用域名 |
 | AI | 手动选台湾、美国、日本、狮城或香港，默认台湾，地区内自动优选 |
-| Google AI | 独立自动测速优选，间隔 10 分钟，闲置时不测 |
+| Google AI | 手动选台湾、美国、日本、狮城或香港，默认台湾。地区内每 10 分钟测速优选，闲置时不测 |
 | Claude | 手动选台湾、美国、日本或狮城，默认台湾，地区内自动优选 |
 
 普通 Google 搜索走全球加速，YouTube 走国际媒体。需要临时指定具体节点时，可以在支持 PROXY 选项的策略里选择它，再在内置 PROXY 里选节点。
@@ -23,10 +23,10 @@
 
 Google AI、Claude、AI 直接订阅 [MetaCubeX 的规则](https://github.com/MetaCubeX/meta-rules-dat)，圈叉每 24 小时刷新。Google AI 包含 Gemini、AI Studio、NotebookLM 和 Antigravity。AI 保留 ChatGPT、Grok、Perplexity 等的分流，Google AI 和 Claude 使用各自的规则。
 
-Google AI 的测速根据代理节点连通性和延迟选线。各项 Google 服务能否使用仍取决于节点的出口和服务支持情况。
+Google AI 使用所选地区的自动测速组。各项 Google 服务能否使用仍取决于节点的出口和服务支持情况。
 
 ## 更新
 
 AI 和 TikTok 的域名列表按 24 小时刷新。策略组、订阅地址、测速参数或图标变动时，用同一条 Raw 链接重新下载主配置。
 
-策略图标取自 [fmz200](https://github.com/fmz200/wool_scripts)、[lige47](https://github.com/lige47/lige_icon) 和 [Qure](https://github.com/Koolson/Qure)。
+AI 使用自制黑色字标。其他策略图标来自 [fmz200](https://github.com/fmz200/wool_scripts) 和 [lige47](https://github.com/lige47/lige_icon)。
