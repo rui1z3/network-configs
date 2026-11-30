@@ -25,7 +25,7 @@ https://raw.githubusercontent.com/rui1z3/quantumult-x-config/refs/heads/main/Qua
 | Google AI | 手动选台湾、日本、狮城、美国或香港，地区内每 10 分钟测速优选，闲置时不测 |
 | Claude | 手动选台湾、日本、狮城或美国，地区内自动优选 |
 
-普通 Google 搜索走全球加速，YouTube 走国际媒体。AI、Google AI 和 Claude 都可以选 `PROXY`，使用内置 `PROXY` 里选定的节点。Claude 和 TikTok 的地区选项为台湾、日本、狮城、美国。TikTok 和兜底分流首选项为「自动选择」。声田音乐首选项为美国，倒数第二项为「自动选择」，与国际媒体一样在最后提供「拒绝」。
+普通 Google 搜索走全球加速，YouTube 走国际媒体。AI、Google AI 和 Claude 都可以选 `PROXY`，使用内置 `PROXY` 里选定的节点。Claude 和 TikTok 的地区选项为台湾、日本、狮城、美国。TikTok 和兜底分流首选项为「自动选择」。声田音乐首选项为美国，倒数第二项为「自动选择」，与国际媒体一样在最后提供「直连（DIRECT）」。
 
 ## AI 规则
 
