@@ -4,7 +4,7 @@
 
 ## 安装
 
-1. 从仓库下载 [Surge-Mac.conf](https://raw.githubusercontent.com/rui1z3/quantumult-x-config/refs/heads/main/Surge-Mac.conf) 到 Mac。
+1. 从仓库下载 [Surge-Mac.conf](https://raw.githubusercontent.com/rui1z3/network-configs/refs/heads/main/Surge-Mac.conf) 到 Mac。
 2. 用文本编辑器打开，搜索 `https://example.invalid/surge-nodes.conf`，替换为你的 **Surge 格式机场订阅**，保存为纯文本 `.conf`。只填 `[Proxy Group]` 下 `PROXY` 的这一处。订阅网址留在本机。
 3. 把这个文件放进 Surge 的本地配置目录，在 Surge Mac 的配置列表里选中它。配置列表可以打开配置目录。也可以在 Surge 里创建本地配置、用文本模式把修改后的内容粘进去并保存。
 4. 在策略组里打开 `PROXY`，确认能看到实际节点，再检查常用地区组和 Claude 是否出现候选。使用规则模式运行。
