@@ -2,6 +2,8 @@
 
 Routing policies and remote rules for Quantumult X, based on [the Cuttlefish profile by ddgksf2013](https://ddgksf2013.top/Profile/QuantumultX.conf).
 
+Surge Mac 用户见 [精简分流版安装说明](SURGE_MAC.md)。
+
 ## 快速导入
 
 [打开 Raw 配置](https://raw.githubusercontent.com/rui1z3/quantumult-x-config/refs/heads/main/QuantumultX.conf)
